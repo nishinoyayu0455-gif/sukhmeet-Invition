@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en" class="is-open" style="--gur: 'Noto Serif Gurmukhi', serif;"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light">
+<title>Gurmeet &amp; Dypali — Wedding Invitation</title>
+<meta name="apple-mobile-web-app-title" content="Gurmeet &amp; Dypali">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="image/intro-poster.webp" fetchpriority="high">
+<link rel="preload" as="image" href="image/hero_bg.webp">
+<link rel="preload" as="image" href="image/couple.webp">
+<link rel="preload" as="image" href="image/khanda.webp">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+<link href="css/fonts-latin.css" rel="stylesheet">
+<link rel="stylesheet" href="css/invite.css">
+<link rel="stylesheet" href="css/fonts-gurmukhi.css"><link rel="stylesheet" href="css/inline_styles.css"></head>
+<body>
+
+<!-- my first-draft intro, replaced by the sample's own intro styles below
+<style>
+#intro{position:fixed;inset:0;z-index:9999;background:#1b2a52;display:flex;align-items:center;justify-content:center;transition:opacity .9s ease,visibility .9s}
+#intro.gone{opacity:0;visibility:hidden;pointer-events:none}
+#intro .stage{position:relative;height:100%;aspect-ratio:9/16;max-width:100%;background:#1b2a52 center/cover no-repeat url('image/intro-poster.webp')}
+#intro video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s}
+#intro.playing video{opacity:1}
+#intro .tap{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);padding:13px 30px;border:1px solid #e9d3a0;border-radius:999px;background:rgba(27,42,82,.82);color:#f3e6bf;font-family:'Cinzel',Georgia,serif;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;animation:introPulse 2s ease-in-out infinite}
+#intro.playing .tap{display:none}
+#intro .skip-v{position:absolute;right:14px;top:14px;display:none;padding:7px 14px;border:1px solid rgba(233,211,160,.7);border-radius:999px;background:rgba(0,0,0,.35);color:#f3e6bf;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+#intro.playing .skip-v{display:block}
+@keyframes introPulse{50%{opacity:.6}}
+body.intro-lock{overflow:hidden}
+</style>
+<div id="intro" role="dialog" aria-label="Wedding invitation intro">
+  <div class="stage" id="introStage">
+    <video id="introVideo" src="intro-video.mp4" poster="image/intro-poster.webp" playsinline preload="auto"></video>
+    <button class="tap" id="introTap" type="button">Tap to Open</button>
+    <button class="skip-v" id="introSkip" type="button">Skip</button>
+  </div>
+</div>
+<script>
+(function(){
+  var intro=document.getElementById('intro'),v=document.getElementById('introVideo'),
+      tap=document.getElementById('introTap'),skip=document.getElementById('introSkip'),done=false;
+  document.body.classList.add('intro-lock');
+  function finish(){
+    if(done)return;done=true;
+    intro.classList.add('gone');
+    document.body.classList.remove('intro-lock');
+    window.scrollTo(0,0);
+    setTimeout(function(){intro.style.display='none';try{v.pause()}catch(e){}},1000);
+  }
+  function start(){
+    intro.classList.add('playing');
+    var p=v.play();
+    if(p&&p.catch)p.catch(function(){finish()});
+  }
+  tap.addEventListener('click',start);
+  intro.querySelector('.stage').addEventListener('click',function(e){if(e.target===this&&!intro.classList.contains('playing'))start()});
+  v.addEventListener('ended',finish);
+  v.addEventListener('error',finish);
+  skip.addEventListener('click',finish);
+})();
+</script>
+-->
+<style>
+.menu-btn,.sheet{display:none!important}
+.fam-grid{align-items:stretch}
+.fam-grid .card-fam{align-self:stretch;min-height:190px;display:flex;flex-direction:column;justify-content:center;margin:0}
+.fam-grid .fam-parents{text-wrap:balance}
+.hero .names .name{font-family:'Great Vibes',cursive!important;font-style:normal!important;font-weight:400!important;letter-spacing:0;line-height:1.15}
+.hero .names .amp{font-family:'Playfair Display',Georgia,serif;font-style:italic}
+.intro-bloom::after{top:128%;padding:10px 22px;border-radius:999px;background:#1b2a52;color:#f3e6bf;border:1px solid #e7c87a;font-size:.72rem;font-weight:600;letter-spacing:.24em;text-shadow:none;box-shadow:0 4px 16px rgba(12,21,48,.45)}
+</style>
+<div class="intro" id="sampleIntro" style="background-image:url('image/intro-poster.webp')" role="dialog" aria-label="Wedding invitation intro">
+  <video class="intro-video" id="sampleIntroVideo" src="intro-video.mp4" poster="image/intro-poster.webp" playsinline preload="auto"></video>
+  <button class="intro-tap" id="sampleIntroTap" type="button" aria-label="Tap to open the invitation"></button>
+  <span class="intro-bloom" aria-hidden="true"></span>
+  <button class="intro-skip" id="sampleIntroSkip" type="button">Skip</button>
+</div>
+<script>
+(function(){
+  var html=document.documentElement,intro=document.getElementById('sampleIntro'),
+      v=document.getElementById('sampleIntroVideo'),tap=document.getElementById('sampleIntroTap'),
+      skip=document.getElementById('sampleIntroSkip'),done=false;
+  html.classList.remove('is-open');html.classList.add('is-sealed');
+  document.body.style.overflow='hidden';
+  function open(){
+    if(done)return;done=true;
+    html.classList.add('is-open');html.classList.remove('is-sealed');
+    document.body.style.overflow='';
+    window.scrollTo(0,0);
+    if(window.__startMusic)setTimeout(window.__startMusic,600);
+    setTimeout(function(){intro.style.display='none';try{v.pause()}catch(e){}},1300);
+  }
+  tap.addEventListener('click',function(){
+    if(window.__primeMusic)window.__primeMusic();
+    intro.classList.add('is-playing');
+    tap.style.display='none';
+    skip.classList.add('is-shown');
+    var p=v.play();
+    if(p&&p.catch)p.catch(open);
+  });
+  v.addEventListener('ended',open);
+  v.addEventListener('error',open);
+  skip.addEventListener('click',function(){intro.classList.add('is-skipped');open()});
+})();
+</script>
+<a class="skip" href="#invite">Skip to the invitation</a>
+
+<main class="invitation" id="invitation">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a6413"></stop><stop offset=".35" stop-color="#c99a3e"></stop>
+      <stop offset=".55" stop-color="#eccb7f"></stop><stop offset=".75" stop-color="#bd8a2b"></stop><stop offset="1" stop-color="#8a6413"></stop>
+    </linearGradient>
+  </defs>
+</svg>
+<section class="hero" id="top" aria-labelledby="hero-names">
+  <div class="hero-stage">
+    <img class="hero-bg" src="image/hero_bg.webp" alt="" width="920" height="1634" fetchpriority="high" decoding="async" data-parallax="-0.05">
+    <div class="hbell hbell-l hero-bell" aria-hidden="true"><img src="image/bell.webp" alt="" loading="lazy" decoding="async"></div>
+    <div class="hbell hbell-r hero-bell" aria-hidden="true"><img src="image/bell.webp" alt="" loading="lazy" decoding="async"></div>
+    <div class="gkhanda hero-khanda" aria-hidden="true"><img src="image/khanda.webp" alt="" decoding="async"></div>
+    <div class="petals" aria-hidden="true"><i class="petal" style="left:11%;--d:12s;--delay:0s;--s:0.7"></i><i class="petal" style="left:48%;--d:19s;--delay:-2.3s;--s:0.7999999999999999"></i><i class="petal" style="left:85%;--d:17s;--delay:-4.6s;--s:0.8999999999999999"></i><i class="petal" style="left:22%;--d:15s;--delay:-6.8999999999999995s;--s:1"></i><i class="petal" style="left:59%;--d:13s;--delay:-9.2s;--s:1.1"></i><i class="petal" style="left:96%;--d:20s;--delay:-11.5s;--s:1.2"></i><i class="petal" style="left:33%;--d:18s;--delay:-13.799999999999999s;--s:0.7"></i><i class="petal" style="left:70%;--d:16s;--delay:-2.099999999999998s;--s:0.7999999999999999"></i></div>
+    <div class="hero-copy">
+      <p class="hero-ikonkar h-in" style="--h:0" lang="pa" title="Ik Onkar">ੴ</p>
+      <p class="motto h-in" style="--h:1">Together in Faith <i>·</i> Forever in Love</p>
+      <div class="h-in" style="--h:2"><div class="kmark hero-mark" aria-hidden="true"><i></i><svg class="ico ico-kmark" viewBox="0 0 100 104" fill="none" stroke="url(#foil)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="50" cy="58" r="19"></circle>
+  <path d="M50 6 L55 30 L53 72 L47 72 L45 30 Z"></path>
+  <path d="M50 10 V70" stroke-width="1"></path>
+  <ellipse cx="50" cy="78" rx="9" ry="3.4"></ellipse>
+  <path d="M50 81 V92"></path><circle cx="50" cy="95" r="3"></circle>
+  <path d="M50 92 C30 90 15 70 21 44 C24 32 32 25 41 22"></path>
+  <path d="M50 92 C70 90 85 70 79 44 C76 32 68 25 59 22"></path></svg><i></i></div></div>
+      <p class="eyebrow h-in" style="--h:3">The Wedding of</p>
+      <h1 class="names" id="hero-names">
+        <span class="name h-in sheen" style="--h: 4; font-size: min(9vw, 46px); white-space: nowrap;">Gurmeet Singh Saluja</span>
+        <span class="amp h-in" style="--h:5">and</span>
+        <span class="name h-in sheen" style="--h: 6; font-size: min(9vw, 46px); white-space: nowrap;">Dypali Dogra</span>
+      </h1>
+      <p class="tagline-lines h-in" style="--h:7">Two Souls<br>One Journey<br>Blessed by Guru Sahib</p>
+    </div>
+    <div class="hero-couple-wrap" data-parallax="0.03"><div class="couple hero-couple"><img src="image/couple.webp" alt="Gurmeet and Dypali together" fetchpriority="high" decoding="async"></div></div>
+    <a class="scroll-cue" href="#invite" aria-label="Scroll to the invitation"><span>Scroll</span><i></i></a>
+  </div>
+</section>
+<section class="section invite" id="invite" hidden style="display:none">
+  <div class="rpetals" aria-hidden="true"><i class="rpetal " style="left:80%;top:16%;transform:rotate(137deg) scale(0.8)"></i><i class="rpetal is-pink" style="left:33%;top:45%;transform:rotate(208deg) scale(0.8999999999999999)"></i><i class="rpetal " style="left:86%;top:74%;transform:rotate(279deg) scale(1)"></i><i class="rpetal is-pink" style="left:39%;top:3%;transform:rotate(350deg) scale(0.6)"></i><i class="rpetal " style="left:92%;top:32%;transform:rotate(61deg) scale(0.7)"></i></div>
+  <div data-reveal="" style="--d: 0ms;" class="is-in"><div class="gkhanda invite-khanda" aria-hidden="true"><img src="image/khanda.webp" alt="" decoding="async"></div></div>
+  
+  
+  <p class="eyebrow-lines is-in" data-reveal="" style="--d: 90ms;">You are<br>cordially invited</p>
+  <p class="invite-line is-in" data-reveal="" style="--d: 180ms;">by S. Kawaljeet Singh Saluja &amp; Sdn. Gurdeep Kaur, and Mr Sushil Dogra &amp; Pawan Dogra, to celebrate the wedding of their beloved children Gurmeet and Dypali, in the presence of Guru Sahib.</p>
+  <div class="card card-date is-in" data-reveal="" hidden style="--d: 270ms;display:none">
+    <p class="cd-eyebrow">Save the Date</p>
+    <div class="bigdate">
+      <span class="bd-dow">Saturday</span>
+      <span class="bd-day">6</span>
+      <span class="bd-month">February 2027</span>
+    </div>
+    <div class="bd-rule" aria-hidden="true"><i></i><svg class="ico ico-mini" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 8c4 6 4 14 0 20-4-6-4-14 0-20z"></path><circle cx="24" cy="30" r="9"></circle><path d="M24 39v4M15 30h-4M37 30h-4"></path></svg><i></i></div>
+    
+    <p class="bd-event">Anand Karaj <em>· 10:00 AM</em></p>
+    <p class="bd-venue">Followed by Lunch<span>12:00 PM</span></p>
+    <div class="bd-actions">
+      <a class="btn btn-primary" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Anand+Karaj+%E2%80%94+Gurmeet+%26+Dypali&amp;dates=20270206T043000Z%2F20270206T060000Z&amp;details=The+Laavan&amp;location=https%3A%2F%2Fmaps.app.goo.gl%2Fwet4Gi2MAPKbxUNR8&amp;ctz=Asia%2FKolkata" data-cal="event" data-title="Anand Karaj — Gurmeet &amp; Dypali" data-start="2027-02-06T10:00:00+05:30" data-end="2027-02-06T11:30:00+05:30" data-details="The Laavan" data-location="https://maps.app.goo.gl/wet4Gi2MAPKbxUNR8" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><span>Add to Calendar</span></a>
+    </div>
+  </div>
+  <div class="vignette is-in" data-reveal="" aria-hidden="true" style="--d: 360ms;"><img src="image/vignette.webp" alt="" width="820" height="459" loading="lazy" decoding="async"></div>
+</section><div class="gold-thread" aria-hidden="true"><i></i><svg class="ico ico-thread" viewBox="0 0 24 16" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.5 6L12 14 8.5 8z"></path><circle cx="12" cy="8" r="1.2"></circle></svg><i></i></div>
+<style>
+.gstd{position:relative;overflow:hidden;color:#fff;text-align:center;background:linear-gradient(160deg,#031a3f,#0e3676);padding:84px 22px}
+.gstd #gsFw{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.gstd .gs-in{position:relative;z-index:1}
+.gstd .gs-eye{font-family:var(--caps);font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:#e6d3a8;display:block;margin-bottom:12px}
+.gstd h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.9rem,8vw,2.6rem);color:#fff;margin:0 0 26px}
+.gs-hearts{display:flex;justify-content:center;gap:clamp(6px,2vw,16px);margin:10px 0 24px}
+.gs-heart{position:relative;width:clamp(86px,26vw,124px);aspect-ratio:1/.94;clip-path:url(#gsHeartClip);background:linear-gradient(160deg,#fffaf0,#f0ddb0);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding-bottom:6%}
+.gs-heart small{font-family:var(--caps);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:#3d6ba3}
+.gs-heart b{font-family:var(--serif);font-weight:700;font-size:clamp(1.3rem,6vw,1.9rem);color:#0e3676;line-height:1}
+.gs-heart canvas{position:absolute;inset:0;width:100%;height:100%;clip-path:url(#gsHeartClip);touch-action:none;cursor:none;transition:opacity .6s}
+.gs-heart canvas.gone{opacity:0;pointer-events:none}
+.gstd .gs-hint{font-family:var(--serif);font-style:italic;font-size:1.05rem;opacity:.9;margin:0}
+#gsCoin{position:fixed;top:0;left:0;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;z-index:400;pointer-events:none;opacity:0;transition:opacity .2s,transform .12s;background:radial-gradient(circle at 35% 30%,#f3dfa8,#bd9552 65%,#a67a2e);border:2px solid #fff6e2;box-shadow:0 4px 12px rgba(0,0,0,.35)}
+#gsCoin.on{opacity:1}#gsCoin.sc2{transform:scale(1.05) rotate(-18deg)}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="gsHeartClip" clipPathUnits="objectBoundingBox"><path d="M0.5,0.95 C0.1,0.65 0,0.4 0,0.25 C0,0.1 0.12,0 0.27,0 C0.37,0 0.46,0.06 0.5,0.15 C0.54,0.06 0.63,0 0.73,0 C0.88,0 1,0.1 1,0.25 C1,0.4 0.9,0.65 0.5,0.95 Z"/></clipPath></svg>
+<section class="gstd" id="date">
+  <canvas id="gsFw" aria-hidden="true"></canvas>
+  <div class="gs-in">
+    <span class="gs-eye" data-reveal>A Date To Remember</span>
+    <h2 data-reveal>Save the Date</h2>
+    <div class="gs-hearts" id="gsHearts" data-reveal></div>
+    <p class="gs-hint" id="gsHint" data-reveal>Scratch each heart to reveal the date</p>
+  </div>
+</section>
+<div id="gsCoin"></div>
+<script>
+(function(){
+  var D=new Date('2027-02-06T10:00:00+05:30'),$=function(i){return document.getElementById(i)};
+  /* place Save the Date right after the "With the Blessings of Our Families" section */
+  document.addEventListener('DOMContentLoaded',function(){
+    var fam=$('families'),sec=$('date');
+    if(fam&&sec)fam.parentNode.insertBefore(sec,fam.nextSibling);
+  });
+  var parts=[['Day',String(D.getDate()).padStart(2,'0')],['Month',D.toLocaleString('en',{month:'short'}).toUpperCase()],['Year',String(D.getFullYear())]];
+  var revealed=0,coin=$('gsCoin');
+  parts.forEach(function(p){
+    var h=document.createElement('div');h.className='gs-heart';
+    h.innerHTML='<small>'+p[0]+'</small><b>'+p[1]+'</b><canvas></canvas>';$('gsHearts').appendChild(h);
+    var cv=h.querySelector('canvas'),cx=cv.getContext('2d'),drawing=false,moves=0,done=false;
+    function init(){
+      var r=h.getBoundingClientRect(),dpr=devicePixelRatio||1;cv.width=r.width*dpr;cv.height=r.height*dpr;
+      var gr=cx.createLinearGradient(0,0,cv.width,cv.height);gr.addColorStop(0,'#d8b46a');gr.addColorStop(.5,'#f3dfa8');gr.addColorStop(1,'#a67a2e');
+      cx.globalCompositeOperation='source-over';cx.fillStyle=gr;cx.fillRect(0,0,cv.width,cv.height);
+      cx.fillStyle='rgba(60,40,10,.55)';cx.font=(12*dpr)+'px Cinzel,serif';cx.textAlign='center';cx.fillText('SCRATCH',cv.width/2,cv.height/2);
+    }
+    setTimeout(init,50);
+    function scratch(e){
+      var r=cv.getBoundingClientRect(),dpr=cv.width/r.width;
+      cx.globalCompositeOperation='destination-out';cx.beginPath();cx.arc((e.clientX-r.left)*dpr,(e.clientY-r.top)*dpr,16*dpr,0,6.28);cx.fill();
+      if(++moves%8===0)check();
+    }
+    function check(){
+      if(done)return;var d=cx.getImageData(0,0,cv.width,cv.height).data,t=0,c=0;
+      for(var i=3;i<d.length;i+=64){t++;if(d[i]<128)c++;}
+      if(c/t>.4){done=true;cv.classList.add('gone');for(var k=0;k<25;k++)boomAt();if(++revealed===3){$('gsHint').textContent='See you on the 6th of February ✨';for(var j=0;j<6;j++)boom();}}
+    }
+    cv.addEventListener('pointerdown',function(e){drawing=true;cv.setPointerCapture(e.pointerId);coin.classList.add('sc2');scratch(e)});
+    cv.addEventListener('pointermove',function(e){coin.style.transform='translate('+e.clientX+'px,'+e.clientY+'px)';if(drawing)scratch(e)});
+    cv.addEventListener('pointerup',function(){drawing=false;coin.classList.remove('sc2')});
+    cv.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')coin.classList.add('on')});
+    cv.addEventListener('pointerleave',function(){coin.classList.remove('on')});
+  });
+  /* fireworks behind the section */
+  var fw=$('gsFw'),fx=fw.getContext('2d'),sparks=[],fwOn=false,fwRun=false;
+  function fwSize(){var r=fw.parentElement.getBoundingClientRect();fw.width=r.width;fw.height=r.height}
+  fwSize();addEventListener('resize',fwSize);
+  function boomAt(){boom()}
+  function boom(){
+    var x=Math.random()<.5?Math.random()*fw.width*.28:fw.width*(.72+Math.random()*.28),y=fw.height*(.08+Math.random()*.4),
+        c=['#e6d3a8','#bd9552','#ffffff','#9bbcf0'][Math.floor(Math.random()*4)];
+    for(var i=0;i<36;i++){var a=i/36*6.28,s=1+Math.random()*2.2;sparks.push({x:x,y:y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:60,c:c})}
+    if(!fwRun){fwRun=true;fwLoop()}
+  }
+  function fwLoop(){
+    fx.clearRect(0,0,fw.width,fw.height);sparks=sparks.filter(function(p){return p.l>0});
+    sparks.forEach(function(p){p.x+=p.vx;p.y+=p.vy;p.vy+=.03;p.l--;fx.globalAlpha=p.l/60;fx.fillStyle=p.c;fx.beginPath();fx.arc(p.x,p.y,1.8,0,6.28);fx.fill()});
+    if(fwOn||sparks.length)requestAnimationFrame(fwLoop);else fwRun=false;
+  }
+  new IntersectionObserver(function(es){es.forEach(function(e){fwOn=e.isIntersecting;if(fwOn){fwSize();if(!fwRun){fwRun=true;fwLoop()}}})}).observe($('date'));
+  setInterval(function(){if(fwOn&&!document.hidden)boom()},1400);
+})();
+</script>
+<section class="section blessing" id="welcome">
+  <p class="blessing-title is-in" data-reveal="" style="--d: 0ms;">With the Blessings of<br>Sri Guru Granth Sahib Ji</p>
+  <p class="blessing-ikonkar is-in" data-reveal="" lang="pa" style="--d: 90ms;">ੴ<small>Ik Onkar</small></p>
+  <div data-reveal="" style="--d: 180ms;" class="is-in"><div class="kmark " aria-hidden="true"><i></i><svg class="ico ico-kmark" viewBox="0 0 100 104" fill="none" stroke="url(#foil)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="50" cy="58" r="19"></circle>
+  <path d="M50 6 L55 30 L53 72 L47 72 L45 30 Z"></path>
+  <path d="M50 10 V70" stroke-width="1"></path>
+  <ellipse cx="50" cy="78" rx="9" ry="3.4"></ellipse>
+  <path d="M50 81 V92"></path><circle cx="50" cy="95" r="3"></circle>
+  <path d="M50 92 C30 90 15 70 21 44 C24 32 32 25 41 22"></path>
+  <path d="M50 92 C70 90 85 70 79 44 C76 32 68 25 59 22"></path></svg><i></i></div></div>
+  <div class="blessing-scene is-in" data-reveal="" style="--d: 270ms;">
+    <div class="arch-crown blessing-arch" aria-hidden="true"><img src="image/arch_crown.webp" alt="" loading="lazy" decoding="async"></div>
+    <img src="image/ceremony_bg.webp" alt="The Gurudwara framed by marble pillars at golden hour" width="900" height="1599" loading="lazy" decoding="async">
+    
+    <blockquote class="blessing-sky bs-gurbani">
+      
+      <div class="kmark bs-mark" aria-hidden="true"><i></i><svg class="ico ico-kmark" viewBox="0 0 100 104" fill="none" stroke="url(#foil)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="50" cy="58" r="19"></circle>
+  <path d="M50 6 L55 30 L53 72 L47 72 L45 30 Z"></path>
+  <path d="M50 10 V70" stroke-width="1"></path>
+  <ellipse cx="50" cy="78" rx="9" ry="3.4"></ellipse>
+  <path d="M50 81 V92"></path><circle cx="50" cy="95" r="3"></circle>
+  <path d="M50 92 C30 90 15 70 21 44 C24 32 32 25 41 22"></path>
+  <path d="M50 92 C70 90 85 70 79 44 C76 32 68 25 59 22"></path></svg><i></i></div>
+      <p class="bs-text bs-text-pa" lang="pa"><span class="bs-line">ਕਰਣ ਕਾਰਣ ਪ੍ਰਭੁ ਏਕੁ ਹੈ ਦੂਸਰ ਨਾਹੀ ਕੋਇ ॥</span><span class="bs-line">ਨਾਨਕ ਤਿਸੁ ਬਲਿਹਾਰਣੈ ਜਲਿ ਥਲਿ ਮਹੀਅਲਿ ਸੋਇ ॥੧॥</span></p>
+      <cite class="bs-src bs-src-pa" lang="pa">ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ</cite>
+      <small class="bs-ref" lang="pa">ਅੰਗ ੨੯੬ · ਰਾਗੁ ਗਉੜੀ · ਮਹਲਾ ੫</small>
+    </blockquote>
+  </div>
+  <div class="card card-words" data-reveal="" style="--d: 360ms;">
+    <span class="card-corner tl"></span><span class="card-corner tr"></span><span class="card-corner bl"></span><span class="card-corner br"></span>
+    <div class="welcome-lines welcome-lines-pa" lang="pa"><p>ਸ੍ਰੀ ਗੁਰੂ ਗ੍ਰੰਥ ਸਾਹਿਬ ਜੀ ਦੀ ਅਪਾਰ ਬਖ਼ਸ਼ਿਸ਼ ਅਤੇ ਸਾਡੇ ਪਰਿਵਾਰਾਂ ਦੇ ਪਿਆਰ ਸਦਕਾ, ਅਸੀਂ ਤੁਹਾਨੂੰ ਸਾਡੇ ਬੱਚਿਆਂ ਦੇ ਜੀਵਨ ਦੇ ਇਸ ਨਵੇਂ ਅਤੇ ਸੁੰਦਰ ਸਫ਼ਰ ਦੀ ਸ਼ੁਰੂਆਤ 'ਤੇ ਆਪਣਾ ਪਿਆਰ ਅਤੇ ਅਸ਼ੀਰਵਾਦ ਦੇਣ ਲਈ ਸੱਦਾ ਦਿੰਦੇ ਹਾਂ।</p></div>
+  </div>
+</section><div class="gold-thread" aria-hidden="true"><i></i><svg class="ico ico-thread" viewBox="0 0 24 16" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.5 6L12 14 8.5 8z"></path><circle cx="12" cy="8" r="1.2"></circle></svg><i></i></div>
+<section class="section families" id="families">
+  <div class="rpetals" aria-hidden="true"><i class="rpetal " style="left:51%;top:19%;transform:rotate(274deg) scale(1)"></i><i class="rpetal is-pink" style="left:4%;top:48%;transform:rotate(345deg) scale(0.6)"></i><i class="rpetal " style="left:57%;top:77%;transform:rotate(56deg) scale(0.7)"></i><i class="rpetal is-pink" style="left:10%;top:6%;transform:rotate(127deg) scale(0.8)"></i><i class="rpetal " style="left:63%;top:35%;transform:rotate(198deg) scale(0.8999999999999999)"></i></div>
+  <div class="garland g-right g-small" data-parallax="0.04" aria-hidden="true" style=""><img src="image/garland.webp" alt="" loading="lazy" decoding="async"></div>
+  
+  <header class="sec-head" data-reveal="" style="--d: 0ms;">
+    <div class="kmark head-mark" aria-hidden="true"><i></i><svg class="ico ico-kmark" viewBox="0 0 100 104" fill="none" stroke="url(#foil)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="50" cy="58" r="19"></circle>
+  <path d="M50 6 L55 30 L53 72 L47 72 L45 30 Z"></path>
+  <path d="M50 10 V70" stroke-width="1"></path>
+  <ellipse cx="50" cy="78" rx="9" ry="3.4"></ellipse>
+  <path d="M50 81 V92"></path><circle cx="50" cy="95" r="3"></circle>
+  <path d="M50 92 C30 90 15 70 21 44 C24 32 32 25 41 22"></path>
+  <path d="M50 92 C70 90 85 70 79 44 C76 32 68 25 59 22"></path></svg><i></i></div>
+    <h2>With the Blessings of Our Families</h2>
+    <p class="sec-sub">Who invite you with open hearts</p>
+  </header>
+  <div class="fam-grid">
+    
+    <div class="card card-fam" data-reveal="" style="--d: 0ms;">
+      <p class="fam-label">Groom's Parents</p>
+
+      <p class="fam-parents">S. Kawaljeet Singh Saluja<span class="fam-amp">&amp;</span>Sdn. Gurdeep Kaur</p>
+    </div>
+    <div class="card card-fam" data-reveal="" style="--d: 90ms;">
+      <p class="fam-label">Bride's Parents</p>
+
+      <p class="fam-parents">Mr Sushil Dogra<span class="fam-amp">&amp;</span>Pawan Dogra</p>
+    </div>
+  </div>
+</section><div class="gold-thread" aria-hidden="true"><i></i><svg class="ico ico-thread" viewBox="0 0 24 16" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.5 6L12 14 8.5 8z"></path><circle cx="12" cy="8" r="1.2"></circle></svg><i></i></div>
+<section class="section schedule" id="schedule" hidden style="display:none">
+  <div class="rpetals" aria-hidden="true"><i class="rpetal " style="left:61%;top:49%;transform:rotate(204deg) scale(1)"></i><i class="rpetal is-pink" style="left:14%;top:78%;transform:rotate(275deg) scale(0.6)"></i><i class="rpetal " style="left:67%;top:7%;transform:rotate(346deg) scale(0.7)"></i><i class="rpetal is-pink" style="left:20%;top:36%;transform:rotate(57deg) scale(0.8)"></i><i class="rpetal " style="left:73%;top:65%;transform:rotate(128deg) scale(0.8999999999999999)"></i></div>
+  
+  <header class="sec-head" data-reveal="" style="--d: 0ms;">
+    <div class="kmark head-mark" aria-hidden="true"><i></i><svg class="ico ico-kmark" viewBox="0 0 100 104" fill="none" stroke="url(#foil)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="50" cy="58" r="19"></circle>
+  <path d="M50 6 L55 30 L53 72 L47 72 L45 30 Z"></path>
+  <path d="M50 10 V70" stroke-width="1"></path>
+  <ellipse cx="50" cy="78" rx="9" ry="3.4"></ellipse>
+  <path d="M50 81 V92"></path><circle cx="50" cy="95" r="3"></circle>
+  <path d="M50 92 C30 90 15 70 21 44 C24 32 32 25 41 22"></path>
+  <path d="M50 92 C70 90 85 70 79 44 C76 32 68 25 59 22"></path></svg><i></i></div>
+    <h2>The Celebrations</h2>
+    <p class="sec-sub">Days of joy, one blessed union</p>
+  </header>
+  
+  <div class="card card-timeline" data-reveal="" style="--d: 90ms;">
+    
+      <div class="tl-day">
+        <div class="tl-badge"><b>24–26</b><span>Jan</span><em>Sun–Tue</em></div>
+        <ol class="tl-list" aria-label="Akhand Path">
+            <li class="tl-item ">
+              <a href="#akhand-path"><i></i><span class="tl-time">24th – 26th January</span><span class="tl-name">Shri Akhand Path</span></a>
+            </li>
+        </ol>
+      </div>
+      <div class="tl-day">
+        <div class="tl-badge"><b>5</b><span>Feb</span><em>Fri</em></div>
+        <ol class="tl-list" aria-label="5 February">
+            <li class="tl-item ">
+              <a href="#sagan"><i></i><span class="tl-time">12:00 Noon</span><span class="tl-name">Sagan &amp; Engagement</span></a>
+            </li>
+            <li class="tl-item ">
+              <a href="#jaggo"><i></i><span class="tl-time">6:00 PM Onwards</span><span class="tl-name">Gadholi &amp; Mehndi</span></a>
+            </li>
+        </ol>
+      </div>
+      <div class="tl-day">
+        <div class="tl-badge"><b>6</b><span>Feb</span><em>Sat</em></div>
+        <ol class="tl-list" aria-label="6 February">
+            <li class="tl-item is-main">
+              <a href="#anand-karaj"><i></i><span class="tl-time">10:00 AM</span><span class="tl-name">Anand Karaj</span></a>
+            </li>
+            <li class="tl-item ">
+              <a href="#lunch"><i></i><span class="tl-time">12:00 PM</span><span class="tl-name">Lunch</span></a>
+            </li>
+        </ol>
+      </div>
+      <div class="tl-day">
+        <div class="tl-badge"><b>17</b><span>Feb</span><em>Wed</em></div>
+        <ol class="tl-list" aria-label="17 February">
+            <li class="tl-item ">
+              <a href="#reception"><i></i><span class="tl-time">7:00 PM</span><span class="tl-name">Reception</span></a>
+            </li>
+        </ol>
+      </div>
+    <div class="tl-actions"><a class="btn btn-ghost btn-sm" href="assets/cal/all.ics" data-cal="all" download=""><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><span>Add All to Calendar</span></a></div>
+  </div>
+</section>
+<!--
+<section class="section event  art-gurudwara" id="akhand-path" aria-labelledby="akhand-path-h">
+  <div class="card card-event" data-reveal="" style="--d: 0ms;">
+    <div class="card-body">
+      <span class="day-chip">24th – 26th January</span>
+      <div class="gkhanda" aria-hidden="true"><img src="image/khanda.webp" alt="" decoding="async" style="width:56px;margin:6px auto"></div>
+      <h3 class="event-name" id="akhand-path-h">Shri Akhand Path</h3>
+      <p class="event-sub">The Continuous Recitation</p>
+      <div class="details">
+        <div class="drow"><svg class="ico ico-row" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><div><span class="d-main">24th – 26th January 2027</span></div></div>
+      </div>
+      <div class="event-actions">
+        <a class="btn btn-primary" href="https://share.google/BQ2vy1YAt0Xgnuytr" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 43s-12-13-12-22a12 12 0 0124 0c0 9-12 22-12 22z"></path><circle cx="24" cy="21" r="4.5"></circle></svg><span>View on Map</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section event  art-lantern" id="sagan" aria-labelledby="sagan-h">
+  <div class="card card-event" data-reveal="" style="--d: 0ms;">
+    <div class="card-body">
+      <span class="day-chip">Friday · 5th February</span>
+      <div class="gkhanda" aria-hidden="true"><img src="image/khanda.webp" alt="" decoding="async" style="width:56px;margin:6px auto"></div>
+      <h3 class="event-name" id="sagan-h">Sagan &amp; Engagement</h3>
+      <p class="event-sub">The Blessing of Togetherness</p>
+      <div class="details">
+        <div class="drow"><svg class="ico ico-row" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><div><span class="d-main">Friday, 5th February 2027</span></div></div>
+        <div class="drow"><svg class="ico ico-row" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"></circle><path d="M24 13v11l8 5"></path></svg><div><span class="d-main">12:00 Noon</span></div></div>
+      </div>
+      <div class="event-actions">
+        <a class="btn btn-primary" href="https://maps.app.goo.gl/qZcSRo3971F9pr6j9?g_st=ic" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 43s-12-13-12-22a12 12 0 0124 0c0 9-12 22-12 22z"></path><circle cx="24" cy="21" r="4.5"></circle></svg><span>View on Map</span></a>
+        <a class="btn btn-ghost btn-sm" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Sagan+%26+Engagement+%E2%80%94+Dypali+%26+Gurmeet&amp;dates=20270205T063000Z%2F20270205T093000Z&amp;location=https%3A%2F%2Fmaps.app.goo.gl%2FqZcSRo3971F9pr6j9&amp;ctz=Asia%2FKolkata" data-cal="event" data-title="Sagan &amp; Engagement — Dypali &amp; Gurmeet" data-start="2027-02-05T12:00:00+05:30" data-end="2027-02-05T15:00:00+05:30" data-details="Sagan &amp; Engagement" data-location="https://maps.app.goo.gl/qZcSRo3971F9pr6j9" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><span>Add to Calendar</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section event  art-dhol" id="jaggo" aria-labelledby="jaggo-h">
+  <div class="rpetals" aria-hidden="true"><i class="rpetal " style="left:22%;top:22%;transform:rotate(51deg) scale(0.7)"></i><i class="rpetal is-pink" style="left:75%;top:51%;transform:rotate(122deg) scale(0.8)"></i><i class="rpetal " style="left:28%;top:80%;transform:rotate(193deg) scale(0.8999999999999999)"></i><i class="rpetal is-pink" style="left:81%;top:9%;transform:rotate(264deg) scale(1)"></i><i class="rpetal " style="left:34%;top:38%;transform:rotate(335deg) scale(0.6)"></i></div>
+  <div class="card card-event" data-reveal="" style="--d: 0ms;">
+    <div class="card-art"><div class="dhol " aria-hidden="true"><img src="image/dhol.webp" alt="" loading="lazy" decoding="async"></div></div>
+    <div class="card-body">
+      <span class="day-chip">Friday · 5th February</span>
+      <div class="kmark card-mark" aria-hidden="true"><i></i><svg class="ico ico-kmark" viewBox="0 0 100 104" fill="none" stroke="url(#foil)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="50" cy="58" r="19"></circle>
+  <path d="M50 6 L55 30 L53 72 L47 72 L45 30 Z"></path>
+  <path d="M50 10 V70" stroke-width="1"></path>
+  <ellipse cx="50" cy="78" rx="9" ry="3.4"></ellipse>
+  <path d="M50 81 V92"></path><circle cx="50" cy="95" r="3"></circle>
+  <path d="M50 92 C30 90 15 70 21 44 C24 32 32 25 41 22"></path>
+  <path d="M50 92 C70 90 85 70 79 44 C76 32 68 25 59 22"></path></svg><i></i></div>
+      <h3 class="event-name" id="jaggo-h">Gadholi &amp; Mehndi</h3>
+      <p class="event-sub">An Evening of Colour &amp; Song</p>
+      <div class="details">
+        <div class="drow"><svg class="ico ico-row" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><div><span class="d-main">Friday, 5th February 2027</span></div></div>
+        <div class="drow"><svg class="ico ico-row" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"></circle><path d="M24 13v11l8 5"></path></svg><div><span class="d-main">6:00 PM Onwards</span></div></div>
+      </div>
+      
+      <div class="event-actions">
+        <a class="btn btn-primary" href="https://maps.app.goo.gl/qZcSRo3971F9pr6j9?g_st=ic" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 43s-12-13-12-22a12 12 0 0124 0c0 9-12 22-12 22z"></path><circle cx="24" cy="21" r="4.5"></circle></svg><span>View on Map</span></a>
+        <a class="btn btn-ghost btn-sm" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Gadholi+%26+Mehndi+%E2%80%94+Dypali+%26+Gurmeet&amp;dates=20270205T123000Z%2F20270205T153000Z&amp;details=Gadholi+%26+Mehndi&amp;location=https%3A%2F%2Fmaps.app.goo.gl%2FqZcSRo3971F9pr6j9&amp;ctz=Asia%2FKolkata" data-cal="event" data-title="Gadholi &amp; Mehndi — Dypali &amp; Gurmeet" data-start="2027-02-05T18:00:00+05:30" data-end="2027-02-05T21:00:00+05:30" data-details="Gadholi &amp; Mehndi" data-location="https://maps.app.goo.gl/qZcSRo3971F9pr6j9" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><span>Add to Calendar</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section event is-main art-gurudwara" id="anand-karaj" aria-labelledby="anand-karaj-h">
+  <div class="rpetals" aria-hidden="true"><i class="rpetal " style="left:93%;top:25%;transform:rotate(188deg) scale(0.8999999999999999)"></i><i class="rpetal is-pink" style="left:46%;top:54%;transform:rotate(259deg) scale(1)"></i><i class="rpetal " style="left:99%;top:83%;transform:rotate(330deg) scale(0.6)"></i><i class="rpetal is-pink" style="left:52%;top:12%;transform:rotate(41deg) scale(0.7)"></i><i class="rpetal " style="left:5%;top:41%;transform:rotate(112deg) scale(0.8)"></i></div>
+  <div class="card card-event" data-reveal="" style="--d: 0ms;">
+    
+    <div class="card-scene"><img src="image/anand_karaj.webp" alt="The Gurudwara across the sarovar at golden hour" width="900" height="593" loading="lazy" decoding="async"></div>
+    <div class="card-body">
+      <span class="day-chip">Saturday · 6th February</span>
+      <div class="kmark card-mark" aria-hidden="true"><i></i><svg class="ico ico-kmark" viewBox="0 0 100 104" fill="none" stroke="url(#foil)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="50" cy="58" r="19"></circle>
+  <path d="M50 6 L55 30 L53 72 L47 72 L45 30 Z"></path>
+  <path d="M50 10 V70" stroke-width="1"></path>
+  <ellipse cx="50" cy="78" rx="9" ry="3.4"></ellipse>
+  <path d="M50 81 V92"></path><circle cx="50" cy="95" r="3"></circle>
+  <path d="M50 92 C30 90 15 70 21 44 C24 32 32 25 41 22"></path>
+  <path d="M50 92 C70 90 85 70 79 44 C76 32 68 25 59 22"></path></svg><i></i></div>
+      <h3 class="event-name" id="anand-karaj-h">Anand Karaj</h3>
+      <p class="event-sub">The Laavan</p>
+      <div class="details">
+        <div class="drow"><svg class="ico ico-row" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><div><span class="d-main">Saturday, 6th February 2027</span></div></div>
+        <div class="drow"><svg class="ico ico-row" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"></circle><path d="M24 13v11l8 5"></path></svg><div><span class="d-main">10:00 AM</span></div></div>
+      </div>
+      <p class="event-note">We humbly request your presence as the couple takes the four laavan around Sri Guru Granth Sahib Ji.</p>
+      <p class="etiquette"><svg class="ico ico-xs" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="27" r="9"></circle><path d="M24 6 L26.5 16 L25.5 36 L22.5 36 L21.5 16 Z"></path><path d="M24 40 C14 39 8 29 11 18M24 40 C34 39 40 29 37 18" stroke-width="1"></path></svg><span>Kindly cover your head and remove footwear before entering the Darbar Sahib.</span></p>
+      <div class="event-actions">
+        <a class="btn btn-primary" href="https://maps.app.goo.gl/wet4Gi2MAPKbxUNR8?g_st=ic" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 43s-12-13-12-22a12 12 0 0124 0c0 9-12 22-12 22z"></path><circle cx="24" cy="21" r="4.5"></circle></svg><span>View on Map</span></a>
+        <a class="btn btn-ghost btn-sm" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Anand+Karaj+%E2%80%94+Gurmeet+%26+Dypali&amp;dates=20270206T043000Z%2F20270206T060000Z&amp;details=The+Laavan&amp;location=https%3A%2F%2Fmaps.app.goo.gl%2Fwet4Gi2MAPKbxUNR8&amp;ctz=Asia%2FKolkata" data-cal="event" data-title="Anand Karaj — Gurmeet &amp; Dypali" data-start="2027-02-06T10:00:00+05:30" data-end="2027-02-06T11:30:00+05:30" data-details="The Laavan" data-location="https://maps.app.goo.gl/wet4Gi2MAPKbxUNR8" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><span>Add to Calendar</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section event  art-lantern" id="lunch" aria-labelledby="lunch-h">
+  <div class="card card-event" data-reveal="" style="--d: 0ms;">
+    <div class="card-body">
+      <span class="day-chip">Saturday · 6th February</span>
+      <div class="gkhanda" aria-hidden="true"><img src="image/khanda.webp" alt="" decoding="async" style="width:56px;margin:6px auto"></div>
+      <h3 class="event-name" id="lunch-h">Lunch</h3>
+      <p class="event-sub">Following the Anand Karaj</p>
+      <div class="details">
+        <div class="drow"><svg class="ico ico-row" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><div><span class="d-main">Saturday, 6th February 2027</span></div></div>
+        <div class="drow"><svg class="ico ico-row" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"></circle><path d="M24 13v11l8 5"></path></svg><div><span class="d-main">12:00 PM</span></div></div>
+      </div>
+      <div class="event-actions">
+        <a class="btn btn-primary" href="https://maps.app.goo.gl/YvUHprr2yM9w7aML6?g_st=ic" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 43s-12-13-12-22a12 12 0 0124 0c0 9-12 22-12 22z"></path><circle cx="24" cy="21" r="4.5"></circle></svg><span>View on Map</span></a>
+        <a class="btn btn-ghost btn-sm" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Lunch+%E2%80%94+Dypali+%26+Gurmeet&amp;dates=20270206T063000Z%2F20270206T083000Z&amp;location=https%3A%2F%2Fmaps.app.goo.gl%2FYvUHprr2yM9w7aML6&amp;ctz=Asia%2FKolkata" data-cal="event" data-title="Lunch — Dypali &amp; Gurmeet" data-start="2027-02-06T12:00:00+05:30" data-end="2027-02-06T14:00:00+05:30" data-details="Lunch following the Anand Karaj" data-location="https://maps.app.goo.gl/YvUHprr2yM9w7aML6" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><span>Add to Calendar</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section event  art-lantern" id="reception" aria-labelledby="reception-h">
+  <div class="rpetals" aria-hidden="true"><i class="rpetal " style="left:64%;top:28%;transform:rotate(325deg) scale(0.6)"></i><i class="rpetal is-pink" style="left:17%;top:57%;transform:rotate(36deg) scale(0.7)"></i><i class="rpetal " style="left:70%;top:86%;transform:rotate(107deg) scale(0.8)"></i><i class="rpetal is-pink" style="left:23%;top:15%;transform:rotate(178deg) scale(0.8999999999999999)"></i><i class="rpetal " style="left:76%;top:44%;transform:rotate(249deg) scale(1)"></i></div>
+  <div class="card card-event" data-reveal="" style="--d: 0ms;">
+    <div class="card-medal"><svg class="ico ico-medal" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 3.5v3m-1 1.4a1 1 0 1 0 2 0a1 1 0 1 0-2 0"></path><path d="M16.5 15c0-4 3.2-6.4 7.5-7 4.3.6 7.5 3 7.5 7"></path><path d="M9.5 15v-2.2c0-1.4.9-2.4 2-2.8 1.1.4 2 1.4 2 2.8V15M34.5 15v-2.2c0-1.4.9-2.4 2-2.8 1.1.4 2 1.4 2 2.8V15"></path><path d="M8 15h32M8 18.5h32"></path><path d="M9.5 18.5V39M38.5 18.5V39"></path><path d="M20 39v-8.5a4 4 0 0 1 8 0V39"></path><path d="M13.5 34v-5a2.6 2.6 0 0 1 5.2 0v5M29.3 34v-5a2.6 2.6 0 0 1 5.2 0v5M13.5 23.5h21"></path><path d="M6 39h36M4 42.5h40"></path></svg></div>
+    <div class="card-body">
+      <span class="day-chip">Wednesday · 17th February</span>
+      <div class="kmark card-mark" aria-hidden="true"><i></i><svg class="ico ico-kmark" viewBox="0 0 100 104" fill="none" stroke="url(#foil)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="50" cy="58" r="19"></circle>
+  <path d="M50 6 L55 30 L53 72 L47 72 L45 30 Z"></path>
+  <path d="M50 10 V70" stroke-width="1"></path>
+  <ellipse cx="50" cy="78" rx="9" ry="3.4"></ellipse>
+  <path d="M50 81 V92"></path><circle cx="50" cy="95" r="3"></circle>
+  <path d="M50 92 C30 90 15 70 21 44 C24 32 32 25 41 22"></path>
+  <path d="M50 92 C70 90 85 70 79 44 C76 32 68 25 59 22"></path></svg><i></i></div>
+      <h3 class="event-name" id="reception-h">Reception</h3>
+      <p class="event-sub">Celebrating the Newlyweds</p>
+      <div class="details">
+        <div class="drow"><svg class="ico ico-row" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><div><span class="d-main">Wednesday, 17th February 2027</span></div></div>
+        <div class="drow"><svg class="ico ico-row" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"></circle><path d="M24 13v11l8 5"></path></svg><div><span class="d-main">7:00 PM</span></div></div>
+      </div>
+      
+      
+      <div class="event-actions">
+        <a class="btn btn-primary" href="https://share.google/mREcrQ34Idg2MUePn" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 43s-12-13-12-22a12 12 0 0124 0c0 9-12 22-12 22z"></path><circle cx="24" cy="21" r="4.5"></circle></svg><span>View on Map</span></a>
+        <a class="btn btn-ghost btn-sm" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Reception+%E2%80%94+Dypali+%26+Gurmeet&amp;dates=20270217T133000Z%2F20270217T163000Z&amp;details=Celebrating+the+Newlyweds&amp;location=https%3A%2F%2Fshare.google%2FmREcrQ34Idg2MUePn&amp;ctz=Asia%2FKolkata" data-cal="event" data-title="Reception — Dypali &amp; Gurmeet" data-start="2027-02-17T19:00:00+05:30" data-end="2027-02-17T22:00:00+05:30" data-details="Celebrating the Newlyweds" data-location="https://share.google/mREcrQ34Idg2MUePn" target="_blank" rel="noopener"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><span>Add to Calendar</span></a>
+      </div>
+    </div>
+  </div>
+</section><div class="gold-thread" aria-hidden="true"><i></i><svg class="ico ico-thread" viewBox="0 0 24 16" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.5 6L12 14 8.5 8z"></path><circle cx="12" cy="8" r="1.2"></circle></svg><i></i></div>
+-->
+<style>
+.pev{padding:34px 22px 10px;text-align:center}
+.pev h2{font-family:var(--caps);font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);font-size:1.15rem;margin:0 0 6px}
+.pev .pev-sub{font-family:var(--serif);font-style:italic;color:var(--ink-soft);margin:0 0 22px}
+.pev-list{display:flex;flex-direction:column;gap:40px;max-width:420px;margin:0 auto}
+.pev-card{display:flex;flex-direction:column;align-items:center;gap:6px}
+.pev-img{width:100%;aspect-ratio:4/5;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(27,42,82,.18);border:1px solid rgba(184,137,47,.45);background:#efe3c6}
+.pev-img img{width:100%;height:100%;object-fit:cover;display:block}
+.pev-name{font-family:var(--caps);color:var(--navy);font-size:1.05rem;letter-spacing:.1em;text-transform:uppercase;margin:10px 0 0}
+.pev-when{font-family:var(--serif);color:var(--ink);font-size:1.1rem;margin:0}
+.pev-btn{display:inline-block;margin-top:6px;padding:9px 22px;border:1px solid var(--gold);border-radius:999px;color:var(--navy);font-family:var(--caps);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;background:rgba(255,255,255,.55)}
+</style>
+<section class="section pev" id="events">
+  <h2 data-reveal>The Celebrations</h2>
+  <p class="pev-sub" data-reveal>Join us for every moment</p>
+  <div class="pev-list">
+    <div class="pev-card" id="akhand-path" data-reveal><div class="pev-img"><img src="image/akhand.png" alt="Shri Akhand Path" loading="lazy" decoding="async"></div><p class="pev-name">Shri Akhand Path</p><p class="pev-when">24th – 26th January 2027</p><a class="pev-btn" href="https://maps.app.goo.gl/jxuV3WrrDzT5eQPA6?g_st=aw" target="_blank" rel="noopener">View Location</a></div>
+    <div class="pev-card" id="sagan" data-reveal><div class="pev-img"><img src="image/ring.png" alt="Sagan and Engagement" loading="lazy" decoding="async"></div><p class="pev-name">Sagan &amp; Engagement</p><p class="pev-when">5th February 2027, 12:00 Noon</p><a class="pev-btn" href="https://maps.app.goo.gl/qZcSRo3971F9pr6j9?g_st=ic" target="_blank" rel="noopener">View Location</a></div>
+    <div class="pev-card" id="jaggo" data-reveal><div class="pev-img"><img src="image/mehindi.png" alt="Gadholi and Mehndi" loading="lazy" decoding="async"></div><p class="pev-name">Gadholi &amp; Mehndi</p><p class="pev-when">5th February 2027, 6:00 PM onwards</p><a class="pev-btn" href="https://maps.app.goo.gl/qZcSRo3971F9pr6j9?g_st=ic" target="_blank" rel="noopener">View Location</a></div>
+    <div class="pev-card" id="anand-karaj" data-reveal><div class="pev-img"><img src="image/anand%20karaj.png" alt="Anand Karaj" loading="lazy" decoding="async"></div><p class="pev-name">Anand Karaj</p><p class="pev-when">6th February 2027, 10:00 AM</p><a class="pev-btn" href="https://maps.app.goo.gl/wet4Gi2MAPKbxUNR8?g_st=ic" target="_blank" rel="noopener">View Location</a></div>
+    <div class="pev-card" id="lunch" data-reveal><div class="pev-img"><img src="image/lunch.png" alt="Lunch" loading="lazy" decoding="async"></div><p class="pev-name">Followed by Lunch</p><p class="pev-when">6th February 2027, 12:00 PM</p><a class="pev-btn" href="https://maps.app.goo.gl/YvUHprr2yM9w7aML6?g_st=ic" target="_blank" rel="noopener">View Location</a></div>
+    <div class="pev-card" id="reception" data-reveal><div class="pev-img"><img src="image/reception.png" alt="Reception" loading="lazy" decoding="async"></div><p class="pev-name">Reception</p><p class="pev-when">17th February 2027, 7:00 PM</p><a class="pev-btn" href="https://maps.app.goo.gl/aXgxidGK8nYt7r7V9?g_st=aw" target="_blank" rel="noopener">View Location</a></div>
+  </div>
+</section>
+<script>
+/* reveal on scroll (replaces the original app.js behaviour) */
+document.addEventListener('DOMContentLoaded',function(){var els=document.querySelectorAll('[data-reveal]');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-in')});return;}
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('is-in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -6% 0px',threshold:.1});
+els.forEach(function(e){io.observe(e)});});
+</script>
+<script>
+/* background music: starts when the invitation opens; the round button toggles it */
+(function(){
+  var a=new Audio('music.mp3');a.loop=true;a.preload='auto';a.volume=.7;
+  var btn=null,wantOn=true;
+  function ui(){if(!btn)return;btn.classList.add('is-shown');btn.classList.toggle('is-playing',!a.paused);btn.setAttribute('aria-pressed',String(!a.paused));btn.setAttribute('aria-label',a.paused?'Play music':'Pause music')}
+  window.__primeMusic=function(){var p=a.play();if(p&&p.then)p.then(function(){a.pause();a.currentTime=0}).catch(function(){})};
+  window.__startMusic=function(){if(!wantOn)return;var p=a.play();if(p&&p.catch)p.catch(function(){});ui()};
+  document.addEventListener('DOMContentLoaded',function(){
+    btn=document.querySelector('button.music');
+    if(btn){btn.addEventListener('click',function(){if(a.paused){wantOn=true;a.play().catch(function(){})}else{wantOn=false;a.pause()}ui()});ui()}
+    a.addEventListener('play',ui);a.addEventListener('pause',ui);
+    document.addEventListener('visibilitychange',function(){if(document.hidden)a.pause();else if(wantOn&&document.documentElement.classList.contains('is-open'))a.play().catch(function(){})});
+  });
+})();
+</script>
+<script>
+/* countdown to the Anand Karaj */
+document.addEventListener('DOMContentLoaded',function(){
+  var T=new Date('2027-02-06T10:00:00+05:30'),
+      grid=document.getElementById('cd-grid'),dateEl=document.getElementById('cd-date'),passed=document.getElementById('cd-passed'),
+      q=function(k){return document.querySelector('[data-cd="'+k+'"]')};
+  function tick(){
+    var d=T-new Date();
+    if(d<=0){grid.hidden=true;grid.style.display='none';dateEl.hidden=true;passed.hidden=false;passed.style.display='block';return;}
+    grid.hidden=false;grid.style.display='';dateEl.hidden=false;passed.hidden=true;passed.style.display='none';
+    var p=function(n){return String(n).padStart(2,'0')};
+    q('days').textContent=p(Math.floor(d/864e5));q('hours').textContent=p(Math.floor(d/36e5)%24);
+    q('minutes').textContent=p(Math.floor(d/6e4)%60);q('seconds').textContent=p(Math.floor(d/1e3)%60);
+  }
+  tick();setInterval(tick,1000);
+});
+</script>
+<section class="section countdown" id="countdown">
+  
+  <header class="sec-head" data-reveal="" style="--d: 0ms;">
+    <div class="kmark head-mark" aria-hidden="true"><i></i><svg class="ico ico-kmark" viewBox="0 0 100 104" fill="none" stroke="url(#foil)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="50" cy="58" r="19"></circle>
+  <path d="M50 6 L55 30 L53 72 L47 72 L45 30 Z"></path>
+  <path d="M50 10 V70" stroke-width="1"></path>
+  <ellipse cx="50" cy="78" rx="9" ry="3.4"></ellipse>
+  <path d="M50 81 V92"></path><circle cx="50" cy="95" r="3"></circle>
+  <path d="M50 92 C30 90 15 70 21 44 C24 32 32 25 41 22"></path>
+  <path d="M50 92 C70 90 85 70 79 44 C76 32 68 25 59 22"></path></svg><i></i></div>
+    <h2>Until We Celebrate</h2>
+    <p class="sec-sub">Counting the days to the Anand Karaj</p>
+  </header>
+  <div class="card card-count" data-reveal="" style="--d: 90ms;">
+    <div class="cd-grid" id="cd-grid" role="timer" aria-live="off" hidden="">
+      
+        <div class="cd-cell"><div class="cd-num" data-cd="days">—</div><div class="cd-lab">Days</div></div>
+        <div class="cd-cell"><div class="cd-num" data-cd="hours">—</div><div class="cd-lab">Hours</div></div>
+        <div class="cd-cell"><div class="cd-num" data-cd="minutes">—</div><div class="cd-lab">Minutes</div></div>
+        <div class="cd-cell"><div class="cd-num" data-cd="seconds">—</div><div class="cd-lab">Seconds</div></div>
+    </div>
+    <p class="cd-date" id="cd-date" hidden=""><svg class="ico ico-xs" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg><span>Saturday, 6 February 2027</span></p>
+    <p class="cd-passed" id="cd-passed">The laavan have been taken. Thank you for your blessings.</p>
+  </div>
+</section>
+<section class="gthanks" id="closing" aria-labelledby="gthanks-h">
+  <span class="gt-ik" lang="pa" aria-hidden="true">ੴ</span>
+  <h2 id="gthanks-h" data-reveal>Thank You</h2>
+  <p class="gt-prose" data-reveal>Your love and blessings mean the world to us. We can't wait to celebrate with you.</p>
+  <p class="gt-nm" data-reveal>Saluja Family</p>
+</section>
+<style>
+.gthanks{padding:96px 24px;text-align:center;background:linear-gradient(180deg,#f7eed8,#efe2c3)}
+.gt-ik{display:block;font-family:var(--gur,'Noto Serif Gurmukhi',serif);font-size:3.2rem;line-height:1;color:#bd9552;margin:0 auto 14px}
+.gthanks h2{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:clamp(2rem,9vw,3rem);color:#0e3676;margin:0 0 12px}
+.gt-prose{font-family:var(--serif);font-size:1.15rem;color:#4a3f23;max-width:380px;margin:0 auto}
+.gt-nm{font-family:'Great Vibes',cursive;font-size:2.8rem;color:#3d6ba3;margin:20px 0 0}
+</style>
+<section class="closing" id="closing-old" hidden style="display:none" aria-labelledby="closing-h">
+  <img class="closing-bg" src="image/finale_bg.webp" alt="" loading="lazy" decoding="async" data-parallax="-0.03" style="">
+  <div class="petals" aria-hidden="true"><i class="petal" style="left:11%;--d:12s;--delay:0s;--s:0.7"></i><i class="petal" style="left:48%;--d:19s;--delay:-2.3s;--s:0.7999999999999999"></i><i class="petal" style="left:85%;--d:17s;--delay:-4.6s;--s:0.8999999999999999"></i><i class="petal" style="left:22%;--d:15s;--delay:-6.8999999999999995s;--s:1"></i><i class="petal" style="left:59%;--d:13s;--delay:-9.2s;--s:1.1"></i><i class="petal" style="left:96%;--d:20s;--delay:-11.5s;--s:1.2"></i></div>
+  <div class="closing-sky">
+    <div data-reveal="" style="--d: 0ms;"><div class="gkhanda closing-khanda" aria-hidden="true"><img src="image/khanda.webp" alt="" decoding="async"></div></div>
+    <h2 id="closing-h" data-reveal="" style="--d: 90ms;">With Love<br>and Blessings</h2>
+    <div class="closing-lines" data-reveal="" style="--d: 180ms;"><p>We look forward to celebrating</p><p>this special chapter with you.</p></div>
+    <p class="closing-signoff" data-reveal="" style="--d: 270ms;">With love, the Saluja family</p>
+  </div>
+  <div class="closing-water">
+    <div data-reveal="" style="--d: 0ms;">
+  <div class="monogram" aria-label="Gurmeet and Dypali">
+    <svg class="monogram-ring" viewBox="0 0 120 120" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="60" cy="60" r="55"></circle><circle cx="60" cy="60" r="49.5" stroke-dasharray=".6 3.4" stroke-width="1.6"></circle><path transform="rotate(0 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(22.5 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(45 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(67.5 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(90 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(112.5 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(135 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(157.5 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(180 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(202.5 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(225 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(247.5 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(270 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(292.5 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(315 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path><path transform="rotate(337.5 60 60)" d="M60 1.5c2.2 2.4 2.2 5 0 7-2.2-2-2.2-4.6 0-7z"></path></svg>
+    <span class="mono-a">G</span><i aria-hidden="true">&amp;</i><span class="mono-b">D</span>
+  </div></div>
+    <p class="closing-names" data-reveal="" style="--d: 90ms;">Gurmeet <i>&amp;</i> Dypali</p>
+    <p class="closing-date" data-reveal="" style="--d: 180ms;">6 · February · 2027</p>
+    <p class="closing-farewell" data-reveal="" style="--d: 270ms;">Until we meet in the presence of Guru Sahib</p>
+    <div class="closing-share" data-reveal="" style="--d: 360ms;">
+      <button class="btn btn-primary js-share" type="button"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M42 6L6 21l14 6 6 14z"></path><path d="M42 6L20 27"></path></svg><span>Share</span></button>
+      <button class="btn btn-light" type="button" id="share-wa"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 41l2.5-8A17 17 0 1117 39z"></path><path d="M18 16c-1 1-2 3-1 6 2 5 6 9 11 10 3 1 4 0 5-1l1-3-4-2-2 2c-3-1-6-4-7-7l2-2-2-4z"></path></svg><span>WhatsApp</span></button>
+      <button class="btn btn-light" type="button" id="share-copy"><svg class="ico ico-btn" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="15" y="15" width="24" height="26" rx="2"></rect><path d="M33 15V9a2 2 0 00-2-2H11a2 2 0 00-2 2v22a2 2 0 002 2h4"></path></svg><span>Copy Link</span></button>
+    </div>
+    <p class="closing-credit"><a href="https://invitivals.com/?utm_source=invitation&amp;utm_medium=footer&amp;utm_campaign=dypali-gurmeet-wedding" target="_blank" rel="noopener">Designed by Invitivals</a></p>
+  </div>
+</section></main>
+<noscript><p style="padding:40px 24px;text-align:center;font-family:Georgia,serif">Please enable JavaScript to open this invitation.</p></noscript>
+<script src="js/auto.js" defer="" data-ready="html.is-open" data-bg="#1b2a52" data-ring="#e9d3a0"></script>
+
+
+<div class="progress" aria-hidden="true" style="transform: scaleX(0.270116);"></div><button class="music is-shown is-playing" type="button" aria-label="Pause music" aria-pressed="true"><svg class="ico" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 36V12l20-5v24"></path><circle cx="13" cy="36" r="5"></circle><circle cx="33" cy="31" r="5"></circle></svg><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button><button class="menu-btn is-shown" type="button" aria-label="Open invitation menu" aria-expanded="false"><span class="khanda menu-khanda" aria-hidden="true"><svg class="ico ico-khanda" viewBox="0 0 100 104" fill="none" stroke="url(#foil)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="50" cy="58" r="19"></circle>
+  <path d="M50 6 L55 30 L53 72 L47 72 L45 30 Z"></path>
+  <path d="M50 10 V70" stroke-width="1"></path>
+  <ellipse cx="50" cy="78" rx="9" ry="3.4"></ellipse>
+  <path d="M50 81 V92"></path><circle cx="50" cy="95" r="3"></circle>
+  <path d="M50 92 C30 90 15 70 21 44 C24 32 32 25 41 22"></path>
+  <path d="M50 92 C70 90 85 70 79 44 C76 32 68 25 59 22"></path></svg></span></button><div class="sheet" hidden="" role="dialog" aria-label="Invitation menu">
+    <div class="sheet-card">
+      <span class="khanda " aria-hidden="true"><svg class="ico ico-khanda" viewBox="0 0 100 104" fill="none" stroke="url(#foil)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="50" cy="58" r="19"></circle>
+  <path d="M50 6 L55 30 L53 72 L47 72 L45 30 Z"></path>
+  <path d="M50 10 V70" stroke-width="1"></path>
+  <ellipse cx="50" cy="78" rx="9" ry="3.4"></ellipse>
+  <path d="M50 81 V92"></path><circle cx="50" cy="95" r="3"></circle>
+  <path d="M50 92 C30 90 15 70 21 44 C24 32 32 25 41 22"></path>
+  <path d="M50 92 C70 90 85 70 79 44 C76 32 68 25 59 22"></path></svg></span>
+      <p class="eyebrow">Gurmeet &amp; Dypali</p>
+      <nav class="sheet-links"><a href="#invite">Invitation</a><a href="#families">Families</a><a href="#events">Celebrations</a><a href="#akhand-path">Akhand Path</a><a href="#sagan">Sagan</a><a href="#jaggo">Mehndi</a><a href="#anand-karaj">Laavan</a><a href="#lunch">Lunch</a><a href="#reception">Reception</a><a href="#closing">Blessings</a></nav>
+      <div class="sheet-actions">
+        <button type="button" class="js-share"><svg class="ico ico-xs" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M42 6L6 21l14 6 6 14z"></path><path d="M42 6L20 27"></path></svg>Share</button>
+        <a class="" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Anand+Karaj+%E2%80%94+Gurmeet+%26+Dypali&amp;dates=20270206T043000Z%2F20270206T060000Z&amp;details=The+Laavan&amp;location=https%3A%2F%2Fmaps.app.goo.gl%2Fwet4Gi2MAPKbxUNR8&amp;ctz=Asia%2FKolkata" data-cal="event" data-title="Anand Karaj — Gurmeet &amp; Dypali" data-start="2027-02-06T10:00:00+05:30" data-end="2027-02-06T11:30:00+05:30" data-details="The Laavan" data-location="https://maps.app.goo.gl/wet4Gi2MAPKbxUNR8" target="_blank" rel="noopener"><svg class="ico ico-xs" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg>Laavan</a>
+        <a class="" href="assets/cal/all.ics" data-cal="all" download=""><svg class="ico ico-xs" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="2"></rect><path d="M7 18h34M15 6v8M33 6v8"></path><path d="M14 25h6M21 25h6M28 25h6M14 32h6M21 32h6"></path></svg>All events</a>
+        <a href="https://maps.app.goo.gl/wet4Gi2MAPKbxUNR8?g_st=ic" target="_blank" rel="noopener"><svg class="ico ico-xs" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 43s-12-13-12-22a12 12 0 0124 0c0 9-12 22-12 22z"></path><circle cx="24" cy="21" r="4.5"></circle></svg>Map</a>
+        <a href="#top" class="js-top"><svg class="ico ico-xs" viewBox="0 0 48 48" fill="none" stroke="url(#foil)" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 28l12-12 12 12"></path></svg>Top</a>
+      </div>
+      <button type="button" class="sheet-close" aria-label="Close menu">×</button>
+    </div></div><canvas class="dust" aria-hidden="true" width="609" height="910"></canvas><button type="button" class="inv-auto is-shown is-gliding" aria-label="Pause auto-scroll" aria-pressed="true"><svg class="ia-ring" viewBox="0 0 48 48" aria-hidden="true"><circle class="ia-track" cx="24" cy="24" r="20"></circle><circle class="ia-fill" cx="24" cy="24" r="20" stroke-dasharray="125.66" stroke-dashoffset="91.72"></circle></svg><svg class="ia-go" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 6.5l5 5 5-5"></path><path d="M7 12.5l5 5 5-5"></path></svg><svg class="ia-wait" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 7v10M14.8 7v10"></path></svg><svg class="ia-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6.8l8 5.2-8 5.2z"></path></svg><span class="ia-tip" aria-hidden="true">Auto-scroll</span></button><script src="js/inline_scripts.js"></script></body></html>
